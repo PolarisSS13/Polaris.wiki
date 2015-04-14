@@ -140,7 +140,7 @@ There are a few files that we only want committing in special circumstances or w
 
 Eg: <br>
 You add a new mob, in its own new file: example_mob.dm
-This file doesn't already exist in the repository's version of NTstation.dme, but it does in your local version, you <b>should</b> commit the .dme. Otherwise, it will not compile. <br>
+This file doesn't already exist in the repository's version of polaris.dme, but it does in your local version, you <b>should</b> commit the .dme. Otherwise, it will not compile. <br>
 
 
 <b>polaris.int:</b> <br>
