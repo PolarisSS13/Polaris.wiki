@@ -123,3 +123,22 @@ A commit is confirmed change of the files in your source code repository, it's h
 
 ![Commiting dialog box](http://ss13polaris.com/wiki/lib/exe/fetch.php?cache=&media=wiki:git5.png)
 
+## Pushing
+After you've made a change to the code, you probably want your change to make it to Polaris's server.  Before that can happen, you need to **push** your commits (changes) to your **origin** remote, which should be the fork of the code that's sitting on Github.
+
+Fortunately, if you cloned your source code, origin should already be set up.
+
+* Right-click in your working folder. Then choose **TortoiseGit**, and **Push**… 
+* Set **Local** and **Remote** to the name of the branch you committed before. (e.g. My_First_Branch). If Remote is empty, copypaste your local branch name to it, and it'll get made as you push. 
+* Under Destination, set Remote: to **origin**. 
+* Click Ok. This'll upload your changes to your remote repo (the one on GitHub). 
+* Head to your GitHub repo e.g https://github.com/NAME/Polaris.git
+
+## Pull Requests
+Now that your changes are on your origin remote, you'll need to get them onto your upstream remote.  To do this, you'll need to request that your changes are incorporated into the source code of the upstream repository.
+* Navigate to your fork on Github.
+* Click Pull Request at the top right.
+* Make sure you don't see a red 'cannot merge' anywhere on the page.
+* Fill out a summary and then create the pull request. 
+
+![Pull request box](http://ss13polaris.com/wiki/lib/exe/fetch.php?cache=&media=wiki:git8.png)
