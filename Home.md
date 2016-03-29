@@ -1,1 +1,11 @@
 Welcome to the Polaris wiki!
+
+If you're a new contributor, the following may be helpful to read.
+
+Git Good at Git
+* [Setup](https://github.com/PolarisSS13/Polaris/wiki/Git-Good-at-Git---Setup)
+* [Operations](https://github.com/PolarisSS13/Polaris/wiki/Git-Good-at-Git---Operations)
+* Advanced Operations (coming soon)
+
+Coding Standards
+* [Standards](https://github.com/PolarisSS13/Polaris/wiki/Coding-Standards)
