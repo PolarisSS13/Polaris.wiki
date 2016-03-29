@@ -57,4 +57,13 @@ Now that your changes are on your origin remote, you'll need to get them onto yo
 * Make sure you don't see a red 'cannot merge' anywhere on the page.
 * Fill out a summary and then create the pull request. 
 
+You're done! In many cases there will be issues pointed out by other contributors, unfortunate merge conflicts, and other things that will require you to revisit your pull request.
+
 ![Pull request box](http://ss13polaris.com/wiki/lib/exe/fetch.php?cache=&media=wiki:git8.png)
+
+## Reverts (local)
+Sometimes, you manage to break your copy, and you'd like to start over, or perhaps you want to switch branches and don't want to commit your changes, and don't care of losing the work you did.  You can easily revert your latest, uncommited changes, so it will be as if you never made a change.  Be careful as **you cannot recover these changes, ever**.
+
+* Right click your repo folder > TortiseGit > Revert
+* Select all the files you want to revert.
+* Click Ok
