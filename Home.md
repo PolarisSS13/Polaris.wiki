@@ -8,4 +8,4 @@ Git Good at Git
 * Advanced Operations (coming soon)
 
 Coding Standards
-* [Standards](https://github.com/PolarisSS13/Polaris/wiki/Coding-Standards)
+* [Standards](https://github.com/PolarisSS13/Polaris/wiki/Code-Standards)
