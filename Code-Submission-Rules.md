@@ -1,4 +1,4 @@
-## Read this if you want to submit code to this codebase.
+## Follow these rules and suggestions if you want to submit code to this codebase, please.
 
 
 **Rules:**
