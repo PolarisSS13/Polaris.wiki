@@ -2,13 +2,13 @@ Welcome to the Polaris wiki!
 
 If you're a new contributor, the following may be helpful to read.
 
-Code Submission Rules
+**Code Submission Rules**
 * [Read Me](https://github.com/PolarisSS13/Polaris/wiki/Code-Submission-Rules)
 
-Git Good at Git
+**Git Good at Git**
 * [Setup](https://github.com/PolarisSS13/Polaris/wiki/Git-Good-at-Git---Setup)
 * [Operations](https://github.com/PolarisSS13/Polaris/wiki/Git-Good-at-Git---Operations)
 * Advanced Operations (coming soon)
 
-Coding Standards
+**Coding Standards**
 * [Standards](https://github.com/PolarisSS13/Polaris/wiki/Code-Standards)
