@@ -11,6 +11,7 @@
 7. List your changes in the first post of your PR. Modified sprites, especially, take a long time to review if you don’t specifically name them in your opening comment.
 8. Compile, run, and test your code before committing. This will catch many of the most obvious bugs and runtimes that show up.
 9. Never assume your code will be merged. We greatly appreciate the work our non-Developer coders do, but not everything will make it in. 
+10. If you are unwilling to correct your code, should it be merged and issues found, it will be removed.
 
 **Suggestions:**
 1. Discuss your ideas with the Staff before you begin coding. It’s much simpler for the staff to discuss and decide on ideas, rather than actual code, and it saves everybody time.
