@@ -12,3 +12,6 @@ If you're a new contributor, the following may be helpful to read.
 
 **Coding Standards**
 * [Standards](https://github.com/PolarisSS13/Polaris/wiki/Code-Standards)
+
+**Instructions & Design**
+* [Making Points of Interest](https://github.com/PolarisSS13/Polaris/wiki/Fundamentals-of-Creating-Points-of-Interest)
