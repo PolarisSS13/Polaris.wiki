@@ -145,3 +145,14 @@ This file doesn't already exist in the repository's version of polaris.dme, but 
 
 <b>polaris.int:</b> <br>
 This file changes to reflect the last thing you had open in DM. It's so you can quickly get back to your work without having to remember the files you were working on. As long as you leave them open, when you close DM, they'll all be open for you the next time you use it. The problem is, it's almost 100% likely that two coders .int files will NOT match, which causes Github to view it as a change. This causes overwrite issues when committing. You cannot prevent this file from changing, however, so make sure to untick it from your commit when committing changes to your branch.
+
+## Outputting Messages
+The traditional way to display a message of text to a player is with.
+
+``mob_ref << "Blah blah."``
+
+This is however somewhat outdated, and now it is much more preferred to use
+
+``to_chat(mob_ref, "Blah blah.")``
+
+instead, which will accomplish what the old way did but allow for future functionality by redirecting most output to a common proc.
