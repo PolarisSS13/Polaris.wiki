@@ -2,6 +2,7 @@
 
 
 **Rules:**
+
 0. This list is always subject to change. As the needs of the server change, it will be updated.
 1. The Development and Server Staff have final say in what code gets merged, and what code does not. Development Staff have the Owner or Member tags on the GitHub. Server Staff are listed on our main Wiki.
 2. Anyone is free to contribute to the codebase, unless specifically prohibited. The Server and Development Staff reserve the right to ban or deny PRs from contributors who have repeatedly added bad or sneaky code.
