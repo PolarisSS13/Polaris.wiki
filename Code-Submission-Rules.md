@@ -11,7 +11,7 @@
 5. Development Staff are not to merge their own PRs, excepting certain circumstances, such as critical bugfixes or permission from Head Staff.
 6. List your changes in the first post of your PR. Modified sprites, especially, take a long time to review if you don’t specifically name them in your opening comment. 
 7. The sole exception to the above is Points of Interest. As PoI’s are  meant to be places to explore it is requested that the full details in regards to loot, enemies, and the layout be discussed privately with development staff.
-8.Compile, run, and test your code before committing. This will catch many of the most obvious bugs and runtimes that show up.
+8. Compile, run, and test your code before committing. This will catch many of the most obvious bugs and runtimes that show up.
 9. If you are unwilling to correct your code, should it be merged and issues found, it will be corrected or removed. Code that is merged and found to contain changes the Development Staff were not made aware of will be corrected or removed.
 10. Keep your Pull Requests simple, specific, and serious, ie: adding one feature or fixing one bug. Do not add features to PRs that have already been reviewed by the Development Staff. PRs that do not meet this standard will be closed at the Development Staff’s discretion.
 11. If after reviewing your PR a member of the development staff deems it necessary for changes to be made, please make those changes. If the requested changes are not made and you cannot provide sufficient reasoning for why these changes are unnecessary/cannot be made your PR may be closed.
