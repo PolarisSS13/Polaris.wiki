@@ -63,7 +63,7 @@ After we're done downloading the source, we need to do some one-time setup for T
 
 Your 'upstream' remote should look like this picture below.
 
-![Your upstream should look like this.](http://ss13polaris.com/wiki/lib/exe/fetch.php?cache=&media=wiki:git1.png)
+![Your upstream should look like this.](https://i.imgur.com/Ifg8opN.png)
 
 Almost done!
 
