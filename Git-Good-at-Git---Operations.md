@@ -9,8 +9,8 @@ Before you start working on something, making sure you're up to date is always a
 * The remote branch should be set to **master**. 
 * Then click Ok. This will pull the latest changes from the master repo.
 
-![Right-click pulling](http://ss13polaris.com/wiki/lib/exe/fetch.php?cache=&media=wiki:git2.png)
-![Pull dialog box.](http://ss13polaris.com/wiki/lib/exe/fetch.php?cache=&media=wiki:git3.png)
+![Right-click pulling](https://i.imgur.com/1oXnRAj.png)
+![Pull dialog box.](https://i.imgur.com/U9KKJBv.png)
 
 ## Making a new Branch
 Branches allow you to organize your changes.  By default, when you cloned your copy of the code, the branch you start on is called **master**.  You should never work directly on the master branch.  You should only update the master branch, or make a new branch and work on that one.  The reason for that is so you can fall back to the master branch if you make a mistake you're unable to fix on a separate branch, without needing to reinstall the source code.
@@ -20,7 +20,7 @@ Branching your source code is also very important for organising your commits.  
 * (Optional) Tick Switch to new branch , if you want to work on it immediately.
 * Press Okay and your new branch is created.
 
-![New branch dialog box](http://ss13polaris.com/wiki/lib/exe/fetch.php?cache=&media=wiki:git4.png)
+![New branch dialog box](https://i.imgur.com/SiRaVIL.png)
 
 ## Switching Branches
 To switch between Branches: 
@@ -37,7 +37,7 @@ A commit is confirmed change of the files in your source code repository, it's h
 * You can then select only the files you want to be committed by ticking or unticking them. You should also write a detailed commit summary, detailing what happened in that commit.
 * Click Ok and the commit will be committed to your local repo! 
 
-![Commiting dialog box](http://ss13polaris.com/wiki/lib/exe/fetch.php?cache=&media=wiki:git5.png)
+![Commiting dialog box](https://i.imgur.com/JH3y6n8.png)
 
 ## Pushing
 After you've made a change to the code, you probably want your change to make it to Polaris's server.  Before that can happen, you need to **push** your commits (changes) to your **origin** remote, which should be the fork of the code that's sitting on Github.
@@ -59,7 +59,7 @@ Now that your changes are on your origin remote, you'll need to get them onto yo
 
 You're done! In many cases there will be issues pointed out by other contributors, unfortunate merge conflicts, and other things that will require you to revisit your pull request.
 
-![Pull request box](http://ss13polaris.com/wiki/lib/exe/fetch.php?cache=&media=wiki:git8.png)
+![Pull request box](https://i.imgur.com/UTXssS7.png)
 
 ## Reverts (local)
 Sometimes, you manage to break your copy, and you'd like to start over, or perhaps you want to switch branches and don't want to commit your changes, and don't care of losing the work you did.  You can easily revert your latest, uncommited changes, so it will be as if you never made a change.  Be careful as **you cannot recover these changes, ever**.
