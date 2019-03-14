@@ -59,7 +59,7 @@ When adding a new submap, please include your new submap inside that list, so Tr
 The actual map file should be in the same folder as the .dm file containing the ``/map_template`` definition.
 This isn't a mapping guide, but here are some helpful things to know when making submaps.
 
-* Submaps should each have a unique area. There should be a .dm file to make new ones for submaps, e.g. ``submaps/cave_submaps/cave_areas.dm``
+* Submaps should each have a unique area. There should be a .dm file to make new ones for submaps, e.g. ``submaps/cave_submaps/cave_areas.dm``. Submaps can have more than one area if needed, however they should still not be shared with any other areas in the game.
 * Submaps should not be larger than 64x64 tiles.
 * Submaps are loaded after the world (the byond definition of ``world``) initializes, but before atom (all objects, such as ``/turf``, ``/obj``, ``/area``, and ``/mob``) initialization, or terrain generation. This means you shouldn't need to worry about trees or ores popping up from under your submap.
 * You can use ``/area/template_noop`` and ``/turf/template_noop`` to act as 'void' areas/tiles, which won't be applied to the main map. For example, if you don't care about what kind of ground surrounds the perimeter of a building in your submap, you should use those void area/tiles, as the map loader ignores them instead of overwriting it with what is defined in the .dmm file.
