@@ -1,5 +1,6 @@
-## Follow these rules and suggestions if you want to submit code to this codebase, please.
+## [**All Polaris community rules are applicable on this platform, in addition to the ones specifically mentioned below.**](https://wiki.ss13polaris.com/index.php?title=Rules)
 
+## Follow these rules and suggestions if you want to submit code to this codebase, please.
 
 **Rules:**
 
