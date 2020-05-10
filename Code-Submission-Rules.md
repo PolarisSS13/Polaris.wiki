@@ -18,7 +18,7 @@
 11. If after reviewing your PR a member of the development staff deems it necessary for changes to be made, please make those changes. If the requested changes are not made and you cannot provide sufficient reasoning for why these changes are unnecessary/cannot be made your PR may be closed.
 12. The Development Staff determines what is or is not a bug, feature, or otherwise.
 13. Never assume your code will be merged. We greatly appreciate the work our non-Staff coders do, but not everything will make it in.
-
+14. Official Polaris events instate a 3-day code freeze for the server. Pull requests may still be merged, but updates will not go live until after the event. This is to avoid the introduction of high-profile bugs that require immediate and intense attention to fix when we are expecting high server populations.
 
 **Suggestions:**
 1. Discuss your ideas with the Staff before you begin coding. It’s much simpler for the staff to discuss and decide on ideas, rather than actual code, and it saves everybody time.
