@@ -5,18 +5,26 @@ Regardless, you're here to figure out what goes into the changelog.
 ***
 ### Update: On the Use of the Autochangelog Bot
 Requested by basically everyone who knows that this is a thing elsewhere, merry christmas I guess.
+
 🆑
+
 experimental - Adds new github action to automatically update the changelog from merged PR descriptions
+
 /🆑
+
 The parsing might be a little janky because I rarely write python code, but if you include a name on the cl-tag line, it should take that as the author instead of the PR author (the default). Generally speaking, the first word of each line is taken as the changelog tag (If there's just one word on the line, it'll skip the line because that's not a changelog). Full list of valid tags are at the top of the script, and adding more should be fairly straightforward because it's just a dict. The added entries for stuff like Adds will be weird to write with because it'll currently consume the Adds as the changelog tag and make everything else the entry, keep that in mind when writing your logs.
 Format is as follows
 
-> :cl: [Author name (optional)]
-> [tag] [some combination of [ ,-:]] [Changelog entry]
-> /:cl:
+> `:cl: [Author name (optional)]`
+> 
+> `[tag] [some combination of [ ,-:]] [Changelog entry]`
+> 
+> `/:cl:`
 
 (Clarification: the `some combination of [ ,-:]` bit means any string of those separates the tag from the changelog entry)
+
 The tag is consumed by the parser and does not appear in the final entry, so if you make a line containing `Adds cats`, then the entry would just be `cats`. The valid tags (And icons they convert to) are as follows:
+``
 validPrefixes = {
 * "fix": 'bugfix',
 * "fixes": 'bugfix',
