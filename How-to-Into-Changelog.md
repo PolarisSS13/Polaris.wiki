@@ -3,6 +3,60 @@ You may have stumbled upon this page after being directed by someone to look at 
 Regardless, you're here to figure out what goes into the changelog.
 
 ***
+### Update: On the Use of the Autochangelog Bot
+Requested by basically everyone who knows that this is a thing elsewhere, merry christmas I guess.
+🆑
+experimental - Adds new github action to automatically update the changelog from merged PR descriptions
+/🆑
+The parsing might be a little janky because I rarely write python code, but if you include a name on the cl-tag line, it should take that as the author instead of the PR author (the default). Generally speaking, the first word of each line is taken as the changelog tag (If there's just one word on the line, it'll skip the line because that's not a changelog). Full list of valid tags are at the top of the script, and adding more should be fairly straightforward because it's just a dict. The added entries for stuff like Adds will be weird to write with because it'll currently consume the Adds as the changelog tag and make everything else the entry, keep that in mind when writing your logs.
+Format is as follows
+
+> :cl: [Author name (optional)]
+> [tag] [some combination of [ ,-:]] [Changelog entry]
+> /:cl:
+
+(Clarification: the `some combination of [ ,-:]` bit means any string of those separates the tag from the changelog entry)
+The tag is consumed by the parser and does not appear in the final entry, so if you make a line containing `Adds cats`, then the entry would just be `cats`. The valid tags (And icons they convert to) are as follows:
+validPrefixes = {
+* "fix": 'bugfix',
+* "fixes": 'bugfix',
+* "bugfix": 'bugfix',
+* "wip": 'wip',
+* "tweak": 'tweak',
+* "tweaks": 'tweak',
+* "rsctweak": 'tweak',
+* "soundadd": 'soundadd',
+* "sounddel": 'sounddel',
+* "add": 'rscadd',
+* "adds": 'rscadd',
+* "rscadd": 'rscadd',
+* "del": 'rscdel',
+* "dels": 'rscdel',
+* "delete": 'rscdel',
+* "deletes": 'rscdel',
+* "rscdel": 'rscdel',
+* "imageadd": 'imageadd',
+* "imagedel": 'imagedel',
+* "maptweak": 'maptweak',
+* "remap": 'maptweak',
+* "remaps": 'maptweak',
+* "typo": 'spellcheck',
+* "spellcheck": 'spellcheck',
+* "experimental": 'experiment',
+* "experiments": 'experiment',
+* "experiment": 'experiment'
+}
+
+I think that format should also let you write changelogs for multiple authors in a single PR (Which I suppose might be useful for downstreams that don't have a pullbot). Since this runs on PR-closed (And skips unmerged closed PRs) mirrorbots that copy PR descs will also update downstreams with the changelogs without needing to make a separate PR to update the changelog. It will also autoprocess manually-generated .yml files, so if people want to stay old-fashioned they're more than welcome to.
+
+Oh, and I tested this about 50 times trying to get it to work (And since I couldn't get the new script to parse the PR body correctly from CMD, that's 50 pull requests I made). A working run can be seen here: https://github.com/Atermonera/Polaris/actions/runs/438966873
+And a skipped run (closed without merge) can be found here:
+https://github.com/Atermonera/Polaris/actions/runs/438971145
+
+I haven't tested this with incorrectly formatted files, because those are mostly either missing :'s or unescaped ""s inside of an entry. The latter is actually concerning but seeing as its fairly trivial for maintainers to edit PRs (Or not merge a PR until the author fixes such) I think that should be fairly straightforward to deal with.
+
+***
+
 ### Why Use a Changelog at All?
 Now, it's occasionally said (usually by people that don't want to go through the hassle of writing changelogs) that people that really want to be kept up to date on the new changes of the code should just watch the github, since you're able to actually see how the code is changing, and participate more permanently in discussions over balance, sprite changes, mapping stuff, etc.. 
 Now, the latter statement is certainly true when compared to discussions in round or on such platforms as Discord, where people tend to forget conversations within days of having them, and searching for stuff from "I dunno, I think somewhere in December? It's somewhere in there," is generally a waste of everyone's time. 
