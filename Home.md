@@ -16,3 +16,6 @@ If you're a new contributor, the following may be helpful to read.
 **Instructions & Design**
 * [Making Points of Interest](https://github.com/PolarisSS13/Polaris/wiki/Fundamentals-of-Creating-Points-of-Interest)
 * [Mapping with StrongDMM](https://github.com/PolarisSS13/Polaris/wiki/Mapping-with-StrongDMM)
+
+**Server Setup**
+* [Webhook Integration](https://github.com/PolarisSS13/Polaris/wiki/Webhooks)
