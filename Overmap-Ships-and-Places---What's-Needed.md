@@ -3,7 +3,7 @@ Proper, full-length guide will be added later to here + the wiki.
 For now, just use this as reference for what is needed for Overmap ships + locations.
 
 **CREATED IN-EDITOR:**
-```c
+```
 /obj/effect/shuttle_landmark
   var edits:
     base_area: what area to replace the shuttle's area with when it's left
